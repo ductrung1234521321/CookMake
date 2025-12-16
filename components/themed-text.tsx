@@ -1,5 +1,6 @@
 import { StyleSheet, Text, type TextProps } from 'react-native';
 
+import { Fonts } from '@/constants/theme';
 import { useThemeColor } from '@/hooks/use-theme-color';
 
 export type ThemedTextProps = TextProps & {
@@ -16,11 +17,15 @@ export function ThemedText({
   ...rest
 }: ThemedTextProps) {
   const color = useThemeColor({ light: lightColor, dark: darkColor }, 'text');
+  // Default font family uses the platform-appropriate value from `Fonts`.
+  const baseFontFamily = Fonts.sans;
+  const typeFontFamily =
+    type === 'title' ? Fonts.rounded : type === 'subtitle' ? Fonts.serif : baseFontFamily;
 
   return (
     <Text
       style={[
-        { color },
+        { color, fontFamily: typeFontFamily },
         type === 'default' ? styles.default : undefined,
         type === 'title' ? styles.title : undefined,
         type === 'defaultSemiBold' ? styles.defaultSemiBold : undefined,
@@ -33,28 +38,32 @@ export function ThemedText({
   );
 }
 
+import { fs } from "@/constants/responsive";
+
+// ...
+
 const styles = StyleSheet.create({
   default: {
-    fontSize: 16,
-    lineHeight: 24,
+    fontSize: fs(16),
+    lineHeight: fs(24),
   },
   defaultSemiBold: {
-    fontSize: 16,
-    lineHeight: 24,
+    fontSize: fs(16),
+    lineHeight: fs(24),
     fontWeight: '600',
   },
   title: {
-    fontSize: 32,
+    fontSize: fs(32),
     fontWeight: 'bold',
-    lineHeight: 32,
+    lineHeight: fs(32),
   },
   subtitle: {
-    fontSize: 20,
+    fontSize: fs(20),
     fontWeight: 'bold',
   },
   link: {
-    lineHeight: 30,
-    fontSize: 16,
+    lineHeight: fs(30),
+    fontSize: fs(16),
     color: '#0a7ea4',
   },
 });

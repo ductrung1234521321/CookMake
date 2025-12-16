@@ -1,12 +1,13 @@
 // Fallback for using MaterialIcons on Android and web.
 
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
-import { SymbolWeight, SymbolViewProps } from 'expo-symbols';
+import { SymbolViewProps, SymbolWeight } from 'expo-symbols';
 import { ComponentProps } from 'react';
 import { OpaqueColorValue, type StyleProp, type TextStyle } from 'react-native';
 
-type IconMapping = Record<SymbolViewProps['name'], ComponentProps<typeof MaterialIcons>['name']>;
-type IconSymbolName = keyof typeof MAPPING;
+type IconMapping = Partial<Record<SymbolViewProps['name'], ComponentProps<typeof MaterialIcons>['name']>>;
+// Allow callers to pass any SF Symbol name; mapping is optional and partial.
+type IconSymbolName = string;
 
 /**
  * Add your SF Symbols to Material Icons mappings here.
@@ -15,6 +16,7 @@ type IconSymbolName = keyof typeof MAPPING;
  */
 const MAPPING = {
   'house.fill': 'home',
+  'upload.fill': 'upload',
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
@@ -31,11 +33,17 @@ export function IconSymbol({
   color,
   style,
 }: {
-  name: IconSymbolName;
+  name?: IconSymbolName;
   size?: number;
   color: string | OpaqueColorValue;
   style?: StyleProp<TextStyle>;
   weight?: SymbolWeight;
 }) {
-  return <MaterialIcons color={color} size={size} name={MAPPING[name]} style={style} />;
+  // If we have a mapping for the provided SF Symbol, use it.
+  // Otherwise fall back to a safe MaterialIcons glyph.
+  const mappingRecord = MAPPING as Record<string, ComponentProps<typeof MaterialIcons>['name'] | undefined>;
+  const materialName: ComponentProps<typeof MaterialIcons>['name'] =
+    name && mappingRecord[name] ? (mappingRecord[name] as ComponentProps<typeof MaterialIcons>['name']) : 'help-outline';
+
+  return <MaterialIcons color={color} size={size} name={materialName} style={style} />;
 }

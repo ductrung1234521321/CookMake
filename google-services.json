@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "279217740769",
+    "project_id": "datahandlingdemo",
+    "storage_bucket": "datahandlingdemo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279217740769:android:3e6d6a2e4c3501cfe390a0",
+        "android_client_info": {
+          "package_name": "com.anonymous.CookMake"                  
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "279217740769-gbtu838jsga4np14uuaqqn9i9lftjpf9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.anonymous.CookMake",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "279217740769-q3ea43dnfg2lpjsl19v6ak0kaomu1q30.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.anonymous.CookMake",
+            "certificate_hash": "8fe924b6729165cb12941aef3a7ecd8dd804d71c"
+          }
+        },
+        {
+          "client_id": "279217740769-inf9j1q64bvqo9ac0hv1a1mk1ousjis6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNDSauZe0T_il--RjPlwEqDfUdQjMLVLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "279217740769-inf9j1q64bvqo9ac0hv1a1mk1ousjis6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "279217740769-3f5jm4ta0rs7ro3r5sfgv3rd8lve2hdd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.anonymous.CookMake"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279217740769:android:d8a3e92543aeed4ee390a0",
+        "android_client_info": {
+          "package_name": "com.example.demo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "279217740769-inf9j1q64bvqo9ac0hv1a1mk1ousjis6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNDSauZe0T_il--RjPlwEqDfUdQjMLVLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "279217740769-inf9j1q64bvqo9ac0hv1a1mk1ousjis6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "279217740769-3f5jm4ta0rs7ro3r5sfgv3rd8lve2hdd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.anonymous.CookMake"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

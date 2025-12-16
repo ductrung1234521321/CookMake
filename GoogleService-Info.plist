@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>279217740769-3f5jm4ta0rs7ro3r5sfgv3rd8lve2hdd.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.279217740769-3f5jm4ta0rs7ro3r5sfgv3rd8lve2hdd</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBVACK9uJmaLRlZwQoKbXHR0C6Fl9zpwJs</string>
+	<key>GCM_SENDER_ID</key>
+	<string>279217740769</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.anonymous.CookMake</string>
+	<key>PROJECT_ID</key>
+	<string>datahandlingdemo</string>
+	<key>STORAGE_BUCKET</key>
+	<string>datahandlingdemo.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:279217740769:ios:54529d63bf52cf13e390a0</string>
+</dict>
+</plist>
